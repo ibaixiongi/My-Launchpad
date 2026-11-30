@@ -1,0 +1,420 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B600000000000000000000F3 /* MyLaunchpad.icns in Resources */ = {isa = PBXBuildFile; fileRef = F60000000000000000000003 /* MyLaunchpad.icns */; };
+		B410000000000000000000F3 /* ErrorAlertPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000007 /* ErrorAlertPresenter.swift */; };
+		B410000000000000000000F2 /* WorkspaceActiveApplicationTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000017 /* WorkspaceActiveApplicationTracker.swift */; };
+		B410000000000000000000F1 /* LauncherWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000005 /* LauncherWindowController.swift */; };
+		B10000000000000000000001 /* FailureSeverity.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000001 /* FailureSeverity.swift */; };
+		B10000000000000000000002 /* RecoverySuggestion.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000002 /* RecoverySuggestion.swift */; };
+		B10000000000000000000003 /* RecoverableAppError.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000003 /* RecoverableAppError.swift */; };
+		B10000000000000000000004 /* LauncherCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000004 /* LauncherCoordinator.swift */; };
+		B10000000000000000000005 /* SettingsCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000005 /* SettingsCoordinator.swift */; };
+		B10000000000000000000006 /* IntegrationContract.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000006 /* IntegrationContract.swift */; };
+		B10000000000000000000007 /* ShortcutConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000007 /* ShortcutConfiguration.swift */; };
+		B10000000000000000000008 /* AppLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000008 /* AppLog.swift */; };
+		B10000000000000000000009 /* LaunchpadModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000009 /* LaunchpadModels.swift */; };
+		B1000000000000000000000A /* LaunchpadStateValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000A /* LaunchpadStateValidator.swift */; };
+		B1000000000000000000000B /* DiscoveryModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000B /* DiscoveryModels.swift */; };
+		B1000000000000000000000C /* IdentityReconciliationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000C /* IdentityReconciliationService.swift */; };
+		B1000000000000000000000D /* InitialLayoutBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000D /* InitialLayoutBuilder.swift */; };
+		B1000000000000000000000E /* GridLayoutService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000E /* GridLayoutService.swift */; };
+		B10000000000000000000011 /* Organization.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000011 /* Organization.swift */; };
+		B1000000000000000000000F /* LauncherInteractionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000F /* LauncherInteractionEngine.swift */; };
+		B10000000000000000000010 /* ApplicationSearchService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000010 /* ApplicationSearchService.swift */; };
+		B20000000000000000000001 /* MyLaunchpadApplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000001 /* MyLaunchpadApplication.swift */; };
+		B20000000000000000000002 /* ApplicationDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000002 /* ApplicationDelegate.swift */; };
+		B20000000000000000000003 /* AppCompositionRoot.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000003 /* AppCompositionRoot.swift */; };
+		B20000000000000000000004 /* ApplicationMenuBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000004 /* ApplicationMenuBuilder.swift */; };
+		B20000000000000000000005 /* LauncherWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000005 /* LauncherWindowController.swift */; };
+		B20000000000000000000006 /* SettingsWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000006 /* SettingsWindowController.swift */; };
+		B20000000000000000000091 /* OnboardingWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000091 /* OnboardingWindowController.swift */; };
+		B20000000000000000000007 /* ErrorAlertPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000007 /* ErrorAlertPresenter.swift */; };
+		B20000000000000000000008 /* IntegrationFileLocation.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000008 /* IntegrationFileLocation.swift */; };
+		B20000000000000000000009 /* AtomicShortcutConfigurationWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000009 /* AtomicShortcutConfigurationWriter.swift */; };
+		B2000000000000000000000A /* LoginItemStatusReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2000000000000000000000A /* LoginItemStatusReader.swift */; };
+		B20000000000000000000092 /* LoginItemAvailability.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000092 /* LoginItemAvailability.swift */; };
+		B41000000000000000000092 /* LoginItemAvailability.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000092 /* LoginItemAvailability.swift */; };
+		B2000000000000000000000B /* PhaseOneDiagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2000000000000000000000B /* PhaseOneDiagnostics.swift */; };
+		B2000000000000000000000C /* FileSystemApplicationScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2000000000000000000000C /* FileSystemApplicationScanner.swift */; };
+		B2000000000000000000000D /* FSEventsApplicationDirectoryMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2000000000000000000000D /* FSEventsApplicationDirectoryMonitor.swift */; };
+		B2000000000000000000000E /* SwiftDataModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2000000000000000000000E /* SwiftDataModels.swift */; };
+		B2000000000000000000000F /* SwiftDataLaunchpadStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2000000000000000000000F /* SwiftDataLaunchpadStore.swift */; };
+		B200000000000000000008A1 /* ConfigurationArchive.swift in Sources */ = {isa = PBXBuildFile; fileRef = F200000000000000000008A1 /* ConfigurationArchive.swift */; };
+		B20000000000000000000010 /* ApplicationIconCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000010 /* ApplicationIconCache.swift */; };
+		B20000000000000000000011 /* AppDiscoveryCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000011 /* AppDiscoveryCoordinator.swift */; };
+		B20000000000000000000012 /* AppDiscoveryRuntime.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000012 /* AppDiscoveryRuntime.swift */; };
+		B20000000000000000000013 /* PhaseTwoDiagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000013 /* PhaseTwoDiagnostics.swift */; };
+		B20000000000000000000014 /* LauncherScreenGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000014 /* LauncherScreenGeometry.swift */; };
+		B20000000000000000000015 /* LauncherViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000015 /* LauncherViewController.swift */; };
+		B4100000000000000000000B /* LauncherViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000015 /* LauncherViewController.swift */; };
+		B2000000000000000000001C /* OrganizationPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2000000000000000000001C /* OrganizationPanel.swift */; };
+		B4100000000000000000000D /* OrganizationPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2000000000000000000001C /* OrganizationPanel.swift */; };
+		B200000000000000000000D8 /* AerialWallpaperStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F200000000000000000000D8 /* AerialWallpaperStore.swift */; };
+		B20000000000000000000016 /* WorkspaceWallpaperProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000016 /* WorkspaceWallpaperProvider.swift */; };
+		B20000000000000000000017 /* WorkspaceActiveApplicationTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000017 /* WorkspaceActiveApplicationTracker.swift */; };
+		B20000000000000000000018 /* LaunchpadLayoutCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000018 /* LaunchpadLayoutCoordinator.swift */; };
+		B20000000000000000000019 /* PagedGridCollectionViewLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000019 /* PagedGridCollectionViewLayout.swift */; };
+		B4100000000000000000000C /* PagedGridCollectionViewLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000019 /* PagedGridCollectionViewLayout.swift */; };
+		B2000000000000000000001A /* ApplicationLaunchService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2000000000000000000001A /* ApplicationLaunchService.swift */; };
+		B2000000000000000000001B /* NSWorkspaceApplicationAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2000000000000000000001B /* NSWorkspaceApplicationAccess.swift */; };
+		B4100000000000000000000E /* NSWorkspaceApplicationAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2000000000000000000001B /* NSWorkspaceApplicationAccess.swift */; };
+		B30000000000000000000001 /* MyLaunchpadHelperApplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = F30000000000000000000001 /* MyLaunchpadHelperApplication.swift */; };
+		B30000000000000000000002 /* HelperApplicationDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F30000000000000000000002 /* HelperApplicationDelegate.swift */; };
+		B30000000000000000000003 /* HelperIntegrationFileLocation.swift in Sources */ = {isa = PBXBuildFile; fileRef = F30000000000000000000003 /* HelperIntegrationFileLocation.swift */; };
+		B30000000000000000000004 /* FileShortcutConfigurationReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = F30000000000000000000004 /* FileShortcutConfigurationReader.swift */; };
+		B30000000000000000000005 /* ShortcutConfigurationInvalidationObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = F30000000000000000000005 /* ShortcutConfigurationInvalidationObserver.swift */; };
+		B30000000000000000000006 /* MainApplicationLauncher.swift in Sources */ = {isa = PBXBuildFile; fileRef = F30000000000000000000006 /* MainApplicationLauncher.swift */; };
+		B30000000000000000000007 /* PhaseOneHelperDiagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = F30000000000000000000007 /* PhaseOneHelperDiagnostics.swift */; };
+		B40000000000000000000001 /* LauncherCoordinatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000001 /* LauncherCoordinatorTests.swift */; };
+		B40000000000000000000002 /* IntegrationContractTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000002 /* IntegrationContractTests.swift */; };
+		B40000000000000000000003 /* RecoverableAppErrorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000003 /* RecoverableAppErrorTests.swift */; };
+		B40000000000000000000004 /* IPCHandshakeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000004 /* IPCHandshakeTests.swift */; };
+		B40000000000000000000005 /* PhaseTwoTestFixtures.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000005 /* PhaseTwoTestFixtures.swift */; };
+		B40000000000000000000006 /* IdentityReconciliationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000006 /* IdentityReconciliationTests.swift */; };
+		B40000000000000000000007 /* DomainModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000007 /* DomainModelTests.swift */; };
+		B40000000000000000000011 /* OrganizationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000011 /* OrganizationTests.swift */; };
+		B40000000000000000000008 /* ApplicationScannerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000008 /* ApplicationScannerTests.swift */; };
+		B40000000000000000000009 /* SwiftDataPersistenceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000009 /* SwiftDataPersistenceTests.swift */; };
+		B4000000000000000000000A /* IconCacheAndMonitorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4000000000000000000000A /* IconCacheAndMonitorTests.swift */; };
+		B4000000000000000000000B /* AppDiscoveryCoordinatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4000000000000000000000B /* AppDiscoveryCoordinatorTests.swift */; };
+		B4000000000000000000000C /* LauncherWindowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4000000000000000000000C /* LauncherWindowTests.swift */; };
+		B4000000000000000000000D /* GridLayoutServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4000000000000000000000D /* GridLayoutServiceTests.swift */; };
+		B4000000000000000000000E /* LauncherInteractionEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4000000000000000000000E /* LauncherInteractionEngineTests.swift */; };
+		B4000000000000000000000F /* ApplicationSearchServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4000000000000000000000F /* ApplicationSearchServiceTests.swift */; };
+		B40000000000000000000010 /* ApplicationLaunchServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000010 /* ApplicationLaunchServiceTests.swift */; };
+		B41000000000000000000001 /* FileSystemApplicationScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2000000000000000000000C /* FileSystemApplicationScanner.swift */; };
+		B41000000000000000000002 /* FSEventsApplicationDirectoryMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2000000000000000000000D /* FSEventsApplicationDirectoryMonitor.swift */; };
+		B41000000000000000000003 /* SwiftDataModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2000000000000000000000E /* SwiftDataModels.swift */; };
+		B41000000000000000000004 /* SwiftDataLaunchpadStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2000000000000000000000F /* SwiftDataLaunchpadStore.swift */; };
+		B410000000000000000008A1 /* ConfigurationArchive.swift in Sources */ = {isa = PBXBuildFile; fileRef = F200000000000000000008A1 /* ConfigurationArchive.swift */; };
+		B41000000000000000000005 /* ApplicationIconCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000010 /* ApplicationIconCache.swift */; };
+		B41000000000000000000006 /* AppDiscoveryCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000011 /* AppDiscoveryCoordinator.swift */; };
+		B41000000000000000000007 /* LauncherScreenGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000014 /* LauncherScreenGeometry.swift */; };
+		B410000000000000000000D8 /* AerialWallpaperStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F200000000000000000000D8 /* AerialWallpaperStore.swift */; };
+		B41000000000000000000008 /* WorkspaceWallpaperProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000016 /* WorkspaceWallpaperProvider.swift */; };
+		B41000000000000000000009 /* LaunchpadLayoutCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000018 /* LaunchpadLayoutCoordinator.swift */; };
+		B4100000000000000000000A /* ApplicationLaunchService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2000000000000000000001A /* ApplicationLaunchService.swift */; };
+		B50000000000000000000001 /* MyLaunchpadUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F50000000000000000000001 /* MyLaunchpadUITests.swift */; };
+		B60000000000000000000001 /* libSharedCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = PR1000000000000000000001 /* libSharedCore.a */; };
+		B60000000000000000000002 /* libSharedCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = PR1000000000000000000001 /* libSharedCore.a */; };
+		B60000000000000000000003 /* libSharedCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = PR1000000000000000000001 /* libSharedCore.a */; };
+		B60000000000000000000004 /* My Launchpad Helper.app in Embed Login Items */ = {isa = PBXBuildFile; fileRef = PR3000000000000000000001 /* My Launchpad Helper.app */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		X10000000000000000000001 = {isa = PBXContainerItemProxy; containerPortal = P10000000000000000000001 /* Project object */; proxyType = 1; remoteGlobalIDString = T10000000000000000000001; remoteInfo = SharedCore; };
+		X10000000000000000000002 = {isa = PBXContainerItemProxy; containerPortal = P10000000000000000000001 /* Project object */; proxyType = 1; remoteGlobalIDString = T30000000000000000000001; remoteInfo = "My Launchpad Helper"; };
+		X10000000000000000000003 = {isa = PBXContainerItemProxy; containerPortal = P10000000000000000000001 /* Project object */; proxyType = 1; remoteGlobalIDString = T10000000000000000000001; remoteInfo = SharedCore; };
+		X10000000000000000000004 = {isa = PBXContainerItemProxy; containerPortal = P10000000000000000000001 /* Project object */; proxyType = 1; remoteGlobalIDString = T10000000000000000000001; remoteInfo = SharedCore; };
+		X10000000000000000000005 = {isa = PBXContainerItemProxy; containerPortal = P10000000000000000000001 /* Project object */; proxyType = 1; remoteGlobalIDString = T20000000000000000000001; remoteInfo = "My Launchpad"; };
+		X10000000000000000000006 = {isa = PBXContainerItemProxy; containerPortal = P10000000000000000000001 /* Project object */; proxyType = 1; remoteGlobalIDString = T30000000000000000000001; remoteInfo = "My Launchpad Helper"; };
+		X10000000000000000000007 = {isa = PBXContainerItemProxy; containerPortal = P10000000000000000000001 /* Project object */; proxyType = 1; remoteGlobalIDString = T20000000000000000000001; remoteInfo = "My Launchpad"; };
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CP2000000000000000000001 /* Embed Login Items */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = Contents/Library/LoginItems;
+			dstSubfolderSpec = 1;
+			files = (
+				B60000000000000000000004 /* My Launchpad Helper.app in Embed Login Items */,
+			);
+			name = "Embed Login Items";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		F60000000000000000000003 /* MyLaunchpad.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = MyLaunchpad.icns; sourceTree = "<group>"; };
+		F10000000000000000000001 /* FailureSeverity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FailureSeverity.swift; sourceTree = "<group>"; };
+		F10000000000000000000002 /* RecoverySuggestion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecoverySuggestion.swift; sourceTree = "<group>"; };
+		F10000000000000000000003 /* RecoverableAppError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecoverableAppError.swift; sourceTree = "<group>"; };
+		F10000000000000000000004 /* LauncherCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LauncherCoordinator.swift; sourceTree = "<group>"; };
+		F10000000000000000000005 /* SettingsCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsCoordinator.swift; sourceTree = "<group>"; };
+		F10000000000000000000006 /* IntegrationContract.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntegrationContract.swift; sourceTree = "<group>"; };
+		F10000000000000000000007 /* ShortcutConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortcutConfiguration.swift; sourceTree = "<group>"; };
+		F10000000000000000000008 /* AppLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLog.swift; sourceTree = "<group>"; };
+		F10000000000000000000009 /* LaunchpadModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchpadModels.swift; sourceTree = "<group>"; };
+		F1000000000000000000000A /* LaunchpadStateValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchpadStateValidator.swift; sourceTree = "<group>"; };
+		F1000000000000000000000B /* DiscoveryModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoveryModels.swift; sourceTree = "<group>"; };
+		F1000000000000000000000C /* IdentityReconciliationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdentityReconciliationService.swift; sourceTree = "<group>"; };
+		F1000000000000000000000D /* InitialLayoutBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InitialLayoutBuilder.swift; sourceTree = "<group>"; };
+		F1000000000000000000000E /* GridLayoutService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridLayoutService.swift; sourceTree = "<group>"; };
+		F10000000000000000000011 /* Organization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Organization.swift; sourceTree = "<group>"; };
+		F1000000000000000000000F /* LauncherInteractionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LauncherInteractionEngine.swift; sourceTree = "<group>"; };
+		F10000000000000000000010 /* ApplicationSearchService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplicationSearchService.swift; sourceTree = "<group>"; };
+		F20000000000000000000001 /* MyLaunchpadApplication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyLaunchpadApplication.swift; sourceTree = "<group>"; };
+		F20000000000000000000002 /* ApplicationDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplicationDelegate.swift; sourceTree = "<group>"; };
+		F20000000000000000000003 /* AppCompositionRoot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCompositionRoot.swift; sourceTree = "<group>"; };
+		F20000000000000000000004 /* ApplicationMenuBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplicationMenuBuilder.swift; sourceTree = "<group>"; };
+		F20000000000000000000005 /* LauncherWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LauncherWindowController.swift; sourceTree = "<group>"; };
+		F20000000000000000000006 /* SettingsWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsWindowController.swift; sourceTree = "<group>"; };
+		F20000000000000000000091 /* OnboardingWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Onboarding/OnboardingWindowController.swift; sourceTree = "<group>"; };
+		F20000000000000000000007 /* ErrorAlertPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorAlertPresenter.swift; sourceTree = "<group>"; };
+		F20000000000000000000008 /* IntegrationFileLocation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntegrationFileLocation.swift; sourceTree = "<group>"; };
+		F20000000000000000000009 /* AtomicShortcutConfigurationWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtomicShortcutConfigurationWriter.swift; sourceTree = "<group>"; };
+		F2000000000000000000000A /* LoginItemStatusReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginItemStatusReader.swift; sourceTree = "<group>"; };
+		F20000000000000000000092 /* LoginItemAvailability.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginItemAvailability.swift; sourceTree = "<group>"; };
+		F2000000000000000000000B /* PhaseOneDiagnostics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhaseOneDiagnostics.swift; sourceTree = "<group>"; };
+		F2000000000000000000000C /* FileSystemApplicationScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileSystemApplicationScanner.swift; sourceTree = "<group>"; };
+		F2000000000000000000000D /* FSEventsApplicationDirectoryMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FSEventsApplicationDirectoryMonitor.swift; sourceTree = "<group>"; };
+		F2000000000000000000000E /* SwiftDataModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataModels.swift; sourceTree = "<group>"; };
+		F2000000000000000000000F /* SwiftDataLaunchpadStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataLaunchpadStore.swift; sourceTree = "<group>"; };
+		F200000000000000000008A1 /* ConfigurationArchive.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigurationArchive.swift; sourceTree = "<group>"; };
+		F20000000000000000000010 /* ApplicationIconCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplicationIconCache.swift; sourceTree = "<group>"; };
+		F20000000000000000000011 /* AppDiscoveryCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDiscoveryCoordinator.swift; sourceTree = "<group>"; };
+		F20000000000000000000012 /* AppDiscoveryRuntime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDiscoveryRuntime.swift; sourceTree = "<group>"; };
+		F20000000000000000000013 /* PhaseTwoDiagnostics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhaseTwoDiagnostics.swift; sourceTree = "<group>"; };
+		F20000000000000000000014 /* LauncherScreenGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LauncherScreenGeometry.swift; sourceTree = "<group>"; };
+		F20000000000000000000015 /* LauncherViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LauncherViewController.swift; sourceTree = "<group>"; };
+		F2000000000000000000001C /* OrganizationPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrganizationPanel.swift; sourceTree = "<group>"; };
+		F200000000000000000000D8 /* AerialWallpaperStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AerialWallpaperStore.swift; sourceTree = "<group>"; };
+		F20000000000000000000016 /* WorkspaceWallpaperProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceWallpaperProvider.swift; sourceTree = "<group>"; };
+		F20000000000000000000017 /* WorkspaceActiveApplicationTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceActiveApplicationTracker.swift; sourceTree = "<group>"; };
+		F20000000000000000000018 /* LaunchpadLayoutCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchpadLayoutCoordinator.swift; sourceTree = "<group>"; };
+		F20000000000000000000019 /* PagedGridCollectionViewLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PagedGridCollectionViewLayout.swift; sourceTree = "<group>"; };
+		F2000000000000000000001A /* ApplicationLaunchService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplicationLaunchService.swift; sourceTree = "<group>"; };
+		F2000000000000000000001B /* NSWorkspaceApplicationAccess.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NSWorkspaceApplicationAccess.swift; sourceTree = "<group>"; };
+		F30000000000000000000001 /* MyLaunchpadHelperApplication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyLaunchpadHelperApplication.swift; sourceTree = "<group>"; };
+		F30000000000000000000002 /* HelperApplicationDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelperApplicationDelegate.swift; sourceTree = "<group>"; };
+		F30000000000000000000003 /* HelperIntegrationFileLocation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelperIntegrationFileLocation.swift; sourceTree = "<group>"; };
+		F30000000000000000000004 /* FileShortcutConfigurationReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileShortcutConfigurationReader.swift; sourceTree = "<group>"; };
+		F30000000000000000000005 /* ShortcutConfigurationInvalidationObserver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortcutConfigurationInvalidationObserver.swift; sourceTree = "<group>"; };
+		F30000000000000000000006 /* MainApplicationLauncher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainApplicationLauncher.swift; sourceTree = "<group>"; };
+		F30000000000000000000007 /* PhaseOneHelperDiagnostics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhaseOneHelperDiagnostics.swift; sourceTree = "<group>"; };
+		F40000000000000000000001 /* LauncherCoordinatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LauncherCoordinatorTests.swift; sourceTree = "<group>"; };
+		F40000000000000000000002 /* IntegrationContractTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntegrationContractTests.swift; sourceTree = "<group>"; };
+		F40000000000000000000003 /* RecoverableAppErrorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecoverableAppErrorTests.swift; sourceTree = "<group>"; };
+		F40000000000000000000004 /* IPCHandshakeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPCHandshakeTests.swift; sourceTree = "<group>"; };
+		F40000000000000000000005 /* PhaseTwoTestFixtures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhaseTwoTestFixtures.swift; sourceTree = "<group>"; };
+		F40000000000000000000006 /* IdentityReconciliationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdentityReconciliationTests.swift; sourceTree = "<group>"; };
+		F40000000000000000000007 /* DomainModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainModelTests.swift; sourceTree = "<group>"; };
+		F40000000000000000000011 /* OrganizationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrganizationTests.swift; sourceTree = "<group>"; };
+		F40000000000000000000008 /* ApplicationScannerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplicationScannerTests.swift; sourceTree = "<group>"; };
+		F40000000000000000000009 /* SwiftDataPersistenceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataPersistenceTests.swift; sourceTree = "<group>"; };
+		F4000000000000000000000A /* IconCacheAndMonitorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IconCacheAndMonitorTests.swift; sourceTree = "<group>"; };
+		F4000000000000000000000B /* AppDiscoveryCoordinatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDiscoveryCoordinatorTests.swift; sourceTree = "<group>"; };
+		F4000000000000000000000C /* LauncherWindowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LauncherWindowTests.swift; sourceTree = "<group>"; };
+		F4000000000000000000000D /* GridLayoutServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridLayoutServiceTests.swift; sourceTree = "<group>"; };
+		F4000000000000000000000E /* LauncherInteractionEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LauncherInteractionEngineTests.swift; sourceTree = "<group>"; };
+		F4000000000000000000000F /* ApplicationSearchServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplicationSearchServiceTests.swift; sourceTree = "<group>"; };
+		F40000000000000000000010 /* ApplicationLaunchServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplicationLaunchServiceTests.swift; sourceTree = "<group>"; };
+		F50000000000000000000001 /* MyLaunchpadUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyLaunchpadUITests.swift; sourceTree = "<group>"; };
+		F60000000000000000000001 /* Main-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Main-Info.plist"; sourceTree = "<group>"; };
+		F60000000000000000000002 /* Helper-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Helper-Info.plist"; sourceTree = "<group>"; };
+		PR1000000000000000000001 /* libSharedCore.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libSharedCore.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		PR2000000000000000000001 /* My Launchpad.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "My Launchpad.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		PR3000000000000000000001 /* My Launchpad Helper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "My Launchpad Helper.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		PR4000000000000000000001 /* MyLaunchpadTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyLaunchpadTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		PR5000000000000000000001 /* MyLaunchpadUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyLaunchpadUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FP1000000000000000000001 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		FP2000000000000000000001 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (B60000000000000000000001 /* libSharedCore.a in Frameworks */, ); runOnlyForDeploymentPostprocessing = 0; };
+		FP3000000000000000000001 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (B60000000000000000000002 /* libSharedCore.a in Frameworks */, ); runOnlyForDeploymentPostprocessing = 0; };
+		FP4000000000000000000001 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (B60000000000000000000003 /* libSharedCore.a in Frameworks */, ); runOnlyForDeploymentPostprocessing = 0; };
+		FP5000000000000000000001 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G00000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				G10000000000000000000001 /* SharedCore */,
+				G20000000000000000000001 /* MyLaunchpad */,
+				G30000000000000000000001 /* MyLaunchpadHelper */,
+				G40000000000000000000001 /* MyLaunchpadTests */,
+				G50000000000000000000001 /* MyLaunchpadUITests */,
+				G60000000000000000000001 /* Config */,
+				G70000000000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G10000000000000000000001 /* SharedCore */ = {isa = PBXGroup; children = (G10000000000000000000002 /* Domain */, G10000000000000000000003 /* ApplicationServices */, G10000000000000000000004 /* Integration */, G10000000000000000000005 /* Logging */, ); path = SharedCore; sourceTree = "<group>"; };
+		G10000000000000000000002 /* Domain */ = {isa = PBXGroup; children = (F10000000000000000000001, F10000000000000000000002, F10000000000000000000003, G10000000000000000000006 /* Discovery */, G10000000000000000000007 /* Model */, ); path = Domain; sourceTree = "<group>"; };
+		G10000000000000000000003 /* ApplicationServices */ = {isa = PBXGroup; children = (F10000000000000000000004, F10000000000000000000005, G10000000000000000000008 /* Discovery */, G10000000000000000000009 /* Layout */, G1000000000000000000000A /* Search */, ); path = ApplicationServices; sourceTree = "<group>"; };
+		G10000000000000000000004 /* Integration */ = {isa = PBXGroup; children = (F10000000000000000000006, F10000000000000000000007, ); path = Integration; sourceTree = "<group>"; };
+		G10000000000000000000005 /* Logging */ = {isa = PBXGroup; children = (F10000000000000000000008, ); path = Logging; sourceTree = "<group>"; };
+		G10000000000000000000006 /* Discovery */ = {isa = PBXGroup; children = (F1000000000000000000000B, ); path = Discovery; sourceTree = "<group>"; };
+		G10000000000000000000007 /* Model */ = {isa = PBXGroup; children = (F10000000000000000000009, F1000000000000000000000A, ); path = Model; sourceTree = "<group>"; };
+		G10000000000000000000008 /* Discovery */ = {isa = PBXGroup; children = (F1000000000000000000000C, F1000000000000000000000D, ); path = Discovery; sourceTree = "<group>"; };
+		G10000000000000000000009 /* Layout */ = {isa = PBXGroup; children = (F1000000000000000000000E, F10000000000000000000011, F1000000000000000000000F, ); path = Layout; sourceTree = "<group>"; };
+		G1000000000000000000000A /* Search */ = {isa = PBXGroup; children = (F10000000000000000000010, ); path = Search; sourceTree = "<group>"; };
+		G20000000000000000000001 /* MyLaunchpad */ = {isa = PBXGroup; children = (G20000000000000000000002 /* App */, G2000000000000000000000B /* ApplicationServices */, G20000000000000000000003 /* Presentation */, G20000000000000000000007 /* Infrastructure */, ); path = MyLaunchpad; sourceTree = "<group>"; };
+		G20000000000000000000002 /* App */ = {isa = PBXGroup; children = (F20000000000000000000001, F20000000000000000000002, F20000000000000000000003, F20000000000000000000004, ); path = App; sourceTree = "<group>"; };
+		G20000000000000000000003 /* Presentation */ = {isa = PBXGroup; children = (F20000000000000000000091, G20000000000000000000004 /* Launcher */, G20000000000000000000005 /* Settings */, G20000000000000000000006 /* ErrorHandling */, ); path = Presentation; sourceTree = "<group>"; };
+		G20000000000000000000004 /* Launcher */ = {isa = PBXGroup; children = (F20000000000000000000005, F20000000000000000000014, F20000000000000000000015, F2000000000000000000001C, F20000000000000000000019, ); path = Launcher; sourceTree = "<group>"; };
+		G20000000000000000000005 /* Settings */ = {isa = PBXGroup; children = (F20000000000000000000006, ); path = Settings; sourceTree = "<group>"; };
+		G20000000000000000000006 /* ErrorHandling */ = {isa = PBXGroup; children = (F20000000000000000000007, ); path = ErrorHandling; sourceTree = "<group>"; };
+		G20000000000000000000007 /* Infrastructure */ = {isa = PBXGroup; children = (G20000000000000000000008 /* Integration */, G20000000000000000000009 /* LoginItem */, G2000000000000000000000A /* Diagnostics */, G2000000000000000000000D /* Discovery */, G2000000000000000000000E /* Persistence */, G2000000000000000000000F /* IconCache */, G20000000000000000000010 /* Wallpaper */, G20000000000000000000011 /* Workspace */, ); path = Infrastructure; sourceTree = "<group>"; };
+		G20000000000000000000008 /* Integration */ = {isa = PBXGroup; children = (F20000000000000000000008, F20000000000000000000009, ); path = Integration; sourceTree = "<group>"; };
+		G20000000000000000000009 /* LoginItem */ = {isa = PBXGroup; children = (F2000000000000000000000A, F20000000000000000000092, ); path = LoginItem; sourceTree = "<group>"; };
+		G2000000000000000000000A /* Diagnostics */ = {isa = PBXGroup; children = (F2000000000000000000000B, F20000000000000000000013, ); path = Diagnostics; sourceTree = "<group>"; };
+		G2000000000000000000000B /* ApplicationServices */ = {isa = PBXGroup; children = (G2000000000000000000000C /* Discovery */, G20000000000000000000012 /* Layout */, G20000000000000000000013 /* Launching */, ); path = ApplicationServices; sourceTree = "<group>"; };
+		G2000000000000000000000C /* Discovery */ = {isa = PBXGroup; children = (F20000000000000000000011, F20000000000000000000012, ); path = Discovery; sourceTree = "<group>"; };
+		G20000000000000000000012 /* Layout */ = {isa = PBXGroup; children = (F20000000000000000000018, ); path = Layout; sourceTree = "<group>"; };
+		G20000000000000000000013 /* Launching */ = {isa = PBXGroup; children = (F2000000000000000000001A, ); path = Launching; sourceTree = "<group>"; };
+		G2000000000000000000000D /* Discovery */ = {isa = PBXGroup; children = (F2000000000000000000000C, F2000000000000000000000D, ); path = Discovery; sourceTree = "<group>"; };
+		G2000000000000000000000E /* Persistence */ = {isa = PBXGroup; children = (F2000000000000000000000E, F2000000000000000000000F, F200000000000000000008A1, ); path = Persistence; sourceTree = "<group>"; };
+		G2000000000000000000000F /* IconCache */ = {isa = PBXGroup; children = (F20000000000000000000010, ); path = IconCache; sourceTree = "<group>"; };
+		G20000000000000000000010 /* Wallpaper */ = {isa = PBXGroup; children = (F200000000000000000000D8, F20000000000000000000016, ); path = Wallpaper; sourceTree = "<group>"; };
+		G20000000000000000000011 /* Workspace */ = {isa = PBXGroup; children = (F20000000000000000000017, F2000000000000000000001B, ); path = Workspace; sourceTree = "<group>"; };
+		G30000000000000000000001 /* MyLaunchpadHelper */ = {isa = PBXGroup; children = (G30000000000000000000002 /* App */, G30000000000000000000003 /* Infrastructure */, ); path = MyLaunchpadHelper; sourceTree = "<group>"; };
+		G30000000000000000000002 /* App */ = {isa = PBXGroup; children = (F30000000000000000000001, F30000000000000000000002, ); path = App; sourceTree = "<group>"; };
+		G30000000000000000000003 /* Infrastructure */ = {isa = PBXGroup; children = (G30000000000000000000004 /* Integration */, G30000000000000000000005 /* IPC */, G30000000000000000000006 /* Diagnostics */, ); path = Infrastructure; sourceTree = "<group>"; };
+		G30000000000000000000004 /* Integration */ = {isa = PBXGroup; children = (F30000000000000000000003, F30000000000000000000004, F30000000000000000000005, ); path = Integration; sourceTree = "<group>"; };
+		G30000000000000000000005 /* IPC */ = {isa = PBXGroup; children = (F30000000000000000000006, ); path = IPC; sourceTree = "<group>"; };
+		G30000000000000000000006 /* Diagnostics */ = {isa = PBXGroup; children = (F30000000000000000000007, ); path = Diagnostics; sourceTree = "<group>"; };
+		G40000000000000000000001 /* MyLaunchpadTests */ = {isa = PBXGroup; children = (F40000000000000000000001, F40000000000000000000002, F40000000000000000000003, F40000000000000000000004, F40000000000000000000005, F40000000000000000000006, F40000000000000000000007, F40000000000000000000011, F40000000000000000000008, F40000000000000000000009, F4000000000000000000000A, F4000000000000000000000B, F4000000000000000000000C, F4000000000000000000000D, F4000000000000000000000E, F4000000000000000000000F, F40000000000000000000010, ); path = MyLaunchpadTests; sourceTree = "<group>"; };
+		G50000000000000000000001 /* MyLaunchpadUITests */ = {isa = PBXGroup; children = (F50000000000000000000001, ); path = MyLaunchpadUITests; sourceTree = "<group>"; };
+		G60000000000000000000001 /* Config */ = {isa = PBXGroup; children = (F60000000000000000000001, F60000000000000000000002, F60000000000000000000003, ); path = Config; sourceTree = "<group>"; };
+		G70000000000000000000001 /* Products */ = {isa = PBXGroup; children = (PR1000000000000000000001, PR2000000000000000000001, PR3000000000000000000001, PR4000000000000000000001, PR5000000000000000000001, ); name = Products; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T10000000000000000000001 /* SharedCore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CL10000000000000000000001;
+			buildPhases = (SP1000000000000000000001, FP1000000000000000000001, );
+			buildRules = ();
+			dependencies = ();
+			name = SharedCore;
+			productName = SharedCore;
+			productReference = PR1000000000000000000001 /* libSharedCore.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		T20000000000000000000001 /* My Launchpad */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CL20000000000000000000001;
+			buildPhases = (SP2000000000000000000001, FP2000000000000000000001, CP2000000000000000000001 /* Embed Login Items */, RP2000000000000000000001, );
+			buildRules = ();
+			dependencies = (TD1000000000000000000001, TD1000000000000000000002, );
+			name = "My Launchpad";
+			productName = "My Launchpad";
+			productReference = PR2000000000000000000001 /* My Launchpad.app */;
+			productType = "com.apple.product-type.application";
+		};
+		T30000000000000000000001 /* My Launchpad Helper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CL30000000000000000000001;
+			buildPhases = (SP3000000000000000000001, FP3000000000000000000001, RP3000000000000000000001, );
+			buildRules = ();
+			dependencies = (TD1000000000000000000003, );
+			name = "My Launchpad Helper";
+			productName = "My Launchpad Helper";
+			productReference = PR3000000000000000000001 /* My Launchpad Helper.app */;
+			productType = "com.apple.product-type.application";
+		};
+		T40000000000000000000001 /* MyLaunchpadTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CL40000000000000000000001;
+			buildPhases = (SP4000000000000000000001, FP4000000000000000000001, RP4000000000000000000001, );
+			buildRules = ();
+			dependencies = (TD1000000000000000000004, TD1000000000000000000005, TD1000000000000000000006, );
+			name = MyLaunchpadTests;
+			productName = MyLaunchpadTests;
+			productReference = PR4000000000000000000001 /* MyLaunchpadTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		T50000000000000000000001 /* MyLaunchpadUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CL50000000000000000000001;
+			buildPhases = (SP5000000000000000000001, FP5000000000000000000001, RP5000000000000000000001, );
+			buildRules = ();
+			dependencies = (TD1000000000000000000007, );
+			name = MyLaunchpadUITests;
+			productName = MyLaunchpadUITests;
+			productReference = PR5000000000000000000001 /* MyLaunchpadUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		P10000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2720;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					T10000000000000000000001 = {CreatedOnToolsVersion = 27.2; };
+					T20000000000000000000001 = {CreatedOnToolsVersion = 27.2; };
+					T30000000000000000000001 = {CreatedOnToolsVersion = 27.2; };
+					T40000000000000000000001 = {CreatedOnToolsVersion = 27.2; };
+					T50000000000000000000001 = {CreatedOnToolsVersion = 27.2; TestTargetID = T20000000000000000000001; };
+				};
+			};
+			buildConfigurationList = CL00000000000000000000001;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh_CN;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base, zh_CN, );
+			mainGroup = G00000000000000000000001;
+			productRefGroup = G70000000000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (T20000000000000000000001, T30000000000000000000001, T10000000000000000000001, T40000000000000000000001, T50000000000000000000001, );
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		RP2000000000000000000001 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (B600000000000000000000F3, ); runOnlyForDeploymentPostprocessing = 0; };
+		RP3000000000000000000001 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		RP4000000000000000000001 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		RP5000000000000000000001 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		SP1000000000000000000001 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B10000000000000000000001, B10000000000000000000002, B10000000000000000000003, B10000000000000000000004, B10000000000000000000005, B10000000000000000000006, B10000000000000000000007, B10000000000000000000008, B10000000000000000000009, B1000000000000000000000A, B1000000000000000000000B, B1000000000000000000000C, B1000000000000000000000D, B1000000000000000000000E, B10000000000000000000011, B1000000000000000000000F, B10000000000000000000010, ); runOnlyForDeploymentPostprocessing = 0; };
+		SP2000000000000000000001 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B20000000000000000000001, B20000000000000000000002, B20000000000000000000003, B20000000000000000000004, B20000000000000000000005, B20000000000000000000006, B20000000000000000000091, B20000000000000000000007, B20000000000000000000008, B20000000000000000000009, B2000000000000000000000A, B20000000000000000000092, B2000000000000000000000B, B2000000000000000000000C, B2000000000000000000000D, B2000000000000000000000E, B2000000000000000000000F, B200000000000000000008A1, B20000000000000000000010, B20000000000000000000011, B20000000000000000000012, B20000000000000000000013, B20000000000000000000014, B20000000000000000000015, B2000000000000000000001C, B200000000000000000000D8, B20000000000000000000016, B20000000000000000000017, B20000000000000000000018, B20000000000000000000019, B2000000000000000000001A, B2000000000000000000001B, ); runOnlyForDeploymentPostprocessing = 0; };
+		SP3000000000000000000001 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B30000000000000000000001, B30000000000000000000002, B30000000000000000000003, B30000000000000000000004, B30000000000000000000005, B30000000000000000000006, B30000000000000000000007, ); runOnlyForDeploymentPostprocessing = 0; };
+		SP4000000000000000000001 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B40000000000000000000001, B40000000000000000000002, B41000000000000000000092, B40000000000000000000003, B40000000000000000000004, B40000000000000000000005, B40000000000000000000006, B40000000000000000000007, B40000000000000000000011, B40000000000000000000008, B40000000000000000000009, B4000000000000000000000A, B4000000000000000000000B, B4000000000000000000000C, B4000000000000000000000D, B4000000000000000000000E, B4000000000000000000000F, B40000000000000000000010, B41000000000000000000001, B41000000000000000000002, B41000000000000000000003, B41000000000000000000004, B410000000000000000008A1, B41000000000000000000005, B41000000000000000000006, B41000000000000000000007, B410000000000000000000D8, B41000000000000000000008, B41000000000000000000009, B4100000000000000000000A, B4100000000000000000000E, B4100000000000000000000D, B4100000000000000000000C, B410000000000000000000F1, B410000000000000000000F2, B410000000000000000000F3, B4100000000000000000000B, ); runOnlyForDeploymentPostprocessing = 0; };
+		SP5000000000000000000001 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B50000000000000000000001, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		TD1000000000000000000001 = {isa = PBXTargetDependency; target = T10000000000000000000001 /* SharedCore */; targetProxy = X10000000000000000000001; };
+		TD1000000000000000000002 = {isa = PBXTargetDependency; target = T30000000000000000000001 /* My Launchpad Helper */; targetProxy = X10000000000000000000002; };
+		TD1000000000000000000003 = {isa = PBXTargetDependency; target = T10000000000000000000001 /* SharedCore */; targetProxy = X10000000000000000000003; };
+		TD1000000000000000000004 = {isa = PBXTargetDependency; target = T10000000000000000000001 /* SharedCore */; targetProxy = X10000000000000000000004; };
+		TD1000000000000000000005 = {isa = PBXTargetDependency; target = T20000000000000000000001 /* My Launchpad */; targetProxy = X10000000000000000000005; };
+		TD1000000000000000000006 = {isa = PBXTargetDependency; target = T30000000000000000000001 /* My Launchpad Helper */; targetProxy = X10000000000000000000006; };
+		TD1000000000000000000007 = {isa = PBXTargetDependency; target = T20000000000000000000001 /* My Launchpad */; targetProxy = X10000000000000000000007; };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		C00000000000000000000001 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; ARCHS = arm64; CLANG_ENABLE_MODULES = YES; CODE_SIGN_IDENTITY = "Apple Development"; CODE_SIGN_STYLE = Automatic; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_HARDENED_RUNTIME = YES; GCC_C_LANGUAGE_STANDARD = gnu17; MACOSX_DEPLOYMENT_TARGET = 27.0; ONLY_ACTIVE_ARCH = YES; SDKROOT = macosx; SUPPORTED_PLATFORMS = macosx; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; SWIFT_VERSION = 5.0; }; name = Debug; };
+		C00000000000000000000002 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; ARCHS = arm64; CLANG_ENABLE_MODULES = YES; CODE_SIGN_IDENTITY = "Apple Development"; CODE_SIGN_STYLE = Automatic; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; ENABLE_HARDENED_RUNTIME = YES; GCC_C_LANGUAGE_STANDARD = gnu17; MACOSX_DEPLOYMENT_TARGET = 27.0; ONLY_ACTIVE_ARCH = NO; SDKROOT = macosx; SUPPORTED_PLATFORMS = macosx; SWIFT_COMPILATION_MODE = wholemodule; SWIFT_OPTIMIZATION_LEVEL = "-O"; SWIFT_VERSION = 5.0; }; name = Release; };
+		C10000000000000000000001 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {DEFINES_MODULE = YES; MACH_O_TYPE = staticlib; PRODUCT_MODULE_NAME = SharedCore; PRODUCT_NAME = SharedCore; SKIP_INSTALL = YES; }; name = Debug; };
+		C10000000000000000000002 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {DEFINES_MODULE = YES; MACH_O_TYPE = staticlib; PRODUCT_MODULE_NAME = SharedCore; PRODUCT_NAME = SharedCore; SKIP_INSTALL = YES; }; name = Release; };
+		C20000000000000000000001 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO; CURRENT_PROJECT_VERSION = 1; ENABLE_APP_SANDBOX = NO; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = "Config/Main-Info.plist"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks"; MARKETING_VERSION = 0.1.0; PRODUCT_BUNDLE_IDENTIFIER = org.mylaunchpad.MyLaunchpad; PRODUCT_NAME = "My Launchpad"; SKIP_INSTALL = NO; }; name = Debug; };
+		C20000000000000000000002 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO; CURRENT_PROJECT_VERSION = 1; ENABLE_APP_SANDBOX = NO; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = "Config/Main-Info.plist"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks"; MARKETING_VERSION = 0.1.0; PRODUCT_BUNDLE_IDENTIFIER = org.mylaunchpad.MyLaunchpad; PRODUCT_NAME = "My Launchpad"; SKIP_INSTALL = NO; }; name = Release; };
+		C30000000000000000000001 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO; CURRENT_PROJECT_VERSION = 1; ENABLE_APP_SANDBOX = NO; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = "Config/Helper-Info.plist"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks"; MARKETING_VERSION = 0.1.0; PRODUCT_BUNDLE_IDENTIFIER = org.mylaunchpad.MyLaunchpad.Helper; PRODUCT_NAME = "My Launchpad Helper"; SKIP_INSTALL = YES; }; name = Debug; };
+		C30000000000000000000002 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO; CURRENT_PROJECT_VERSION = 1; ENABLE_APP_SANDBOX = NO; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = "Config/Helper-Info.plist"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks"; MARKETING_VERSION = 0.1.0; PRODUCT_BUNDLE_IDENTIFIER = org.mylaunchpad.MyLaunchpad.Helper; PRODUCT_NAME = "My Launchpad Helper"; SKIP_INSTALL = YES; }; name = Release; };
+		C40000000000000000000001 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = ""; CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO; ENABLE_TESTING_SEARCH_PATHS = YES; GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = org.mylaunchpad.MyLaunchpadTests; PRODUCT_NAME = MyLaunchpadTests; SKIP_INSTALL = YES; TEST_HOST = ""; }; name = Debug; };
+		C40000000000000000000002 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = ""; CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO; ENABLE_TESTING_SEARCH_PATHS = YES; GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = org.mylaunchpad.MyLaunchpadTests; PRODUCT_NAME = MyLaunchpadTests; SKIP_INSTALL = YES; TEST_HOST = ""; }; name = Release; };
+		C50000000000000000000001 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO; ENABLE_HARDENED_RUNTIME = NO; GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = org.mylaunchpad.MyLaunchpadUITests; PRODUCT_NAME = MyLaunchpadUITests; SKIP_INSTALL = YES; TEST_TARGET_NAME = "My Launchpad"; }; name = Debug; };
+		C50000000000000000000002 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO; ENABLE_HARDENED_RUNTIME = NO; GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = org.mylaunchpad.MyLaunchpadUITests; PRODUCT_NAME = MyLaunchpadUITests; SKIP_INSTALL = YES; TEST_TARGET_NAME = "My Launchpad"; }; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CL00000000000000000000001 = {isa = XCConfigurationList; buildConfigurations = (C00000000000000000000001 /* Debug */, C00000000000000000000002 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		CL10000000000000000000001 = {isa = XCConfigurationList; buildConfigurations = (C10000000000000000000001 /* Debug */, C10000000000000000000002 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		CL20000000000000000000001 = {isa = XCConfigurationList; buildConfigurations = (C20000000000000000000001 /* Debug */, C20000000000000000000002 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		CL30000000000000000000001 = {isa = XCConfigurationList; buildConfigurations = (C30000000000000000000001 /* Debug */, C30000000000000000000002 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		CL40000000000000000000001 = {isa = XCConfigurationList; buildConfigurations = (C40000000000000000000001 /* Debug */, C40000000000000000000002 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		CL50000000000000000000001 = {isa = XCConfigurationList; buildConfigurations = (C50000000000000000000001 /* Debug */, C50000000000000000000002 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = P10000000000000000000001 /* Project object */;
+}
+
